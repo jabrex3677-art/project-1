@@ -1,0 +1,20 @@
+body {
+  background: rgb(230, 230, 255);
+  padding: 20px;
+  font-family: Arial;
+}
+
+/* .card {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+} */
+
