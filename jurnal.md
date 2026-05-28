@@ -4,7 +4,7 @@
 
 **Kelas:** [ 11 ]
 
-**Nama Proyek:** project-1
+**Nama Proyek:** Data Santri [React Components Project-1]
 
 **Link Vercel:** [-]
 
@@ -22,8 +22,8 @@
 
 **Alasan Pemisahan Komponen:***Tuliskan alasan logismu mengapa kamu membagi komponen seperti Header, Footer, atau Card. Bagaimana struktur folder `src/components` milikmu?*
 
-> [Dengan cara ini, proses pengembangan dan debugging menjadi lebih mudah karena setiap bagian memiliki tanggung jawab tersendiri. Struktur folder src/components saya digunakan untuk menyimpan komponen-komponen UI agar project lebih terorganisir dan scalable ketika project berkembang menjadi lebih besar.]
-> [ Selain itu, pemisahan komponen membuat tampilan dapat digunakan kembali (reusable) pada halaman lain tanpa harus menulis ulang kode yang sama. ]
+> [Pada project ini saya memisahkan tampilan menjadi komponen Card agar kode lebih rapi dan reusable. Komponen Card digunakan untuk menampilkan data setiap santri seperti nama, kelas, dan hafalan.]
+> [ Struktur ini dibuat supaya jika data bertambah, kita tidak perlu menulis ulang HTML satu per satu, cukup menggunakan .map() untuk menampilkan semua data. ]
 
 ---
 
@@ -33,19 +33,19 @@
 
 **Prompt 1 (Fokus pada Logika / State):**
 
-> [ "Bantu saya membuat fitur form contact di React yang terhubung dengan LocalStorage. Gunakan useState untuk menyimpan input form dan useEffect untuk menyimpan data secara otomatis ke LocalStorage. Pastikan data tetap muncul setelah halaman di-refresh." ]
+> [ Buatkan contoh React yang menampilkan data array santri menggunakan map dan component Card ]
 
 
 
 **Prompt 2 (Fokus pada UI / Routing):**
 
->  "Bantu saya membuat tampilan halaman React dengan React Router yang memiliki navigasi Home, About, dan Contact. Gunakan komponen terpisah untuk setiap halaman dan tambahkan navbar sederhana agar perpindahan halaman berjalan tanpa reload."
+>  [ Buatkan component Card di React untuk menampilkan nama, kelas, dan hafalan]
 
 > 
 
 **Hasil Evaluasi Prompt:***Apakah AI langsung memberikan kode yang benar? Atau kamu harus mengoreksi prompt tersebut? Jelaskan.*
 
-> [ AI tidak langsung memberikan kode yang sepenuhnya benar karena ada beberapa bagian yang masih perlu disesuaikan, seperti struktur folder dan penempatan routing. Saya harus memperjelas prompt agar AI menghasilkan kode yang sesuai dengan kebutuhan project saya. Setelah prompt diperbaiki dan dibuat lebih spesifik, hasil kode menjadi lebih tepat dan mudah digunakan. ]
+> [ AI langsung memberikan struktur yang cukup sesuai. Namun saya tetap perlu menyesuaikan data agar cocok dengan kebutuhan proyek, seperti menambahkan id sebagai key saat melakukan mapping agar tidak terjadi error di React. ]
 
 > 
 
@@ -57,19 +57,19 @@
 
 - **Deskripsi Error / Bug:** *Contoh: Data pesan di form kontak hilang saat halaman di-refresh.*
     
-    > [Tampilan halaman React tidak muncul dan browser hanya menampilkan layar putih (blank page) setelah menambahkan React Router]
+    > [ Awalnya saya bingung kenapa data tidak muncul satu per satu dalam bentuk card.Masalahnya adalah saya belum menggunakan .map() untuk merender array data santri.]
     > 
 - **Langkah Investigasi:** *Bagaimana cara kamu mencari tahu letak kesalahannya? (Apakah pakai console.log?)*
     
-    > [Saya mengecek pesan error di terminal dan inspect browser. Setelah itu saya memeriksa kembali import file dan struktur routing yang saya buat. Saya juga menggunakan console.log() untuk memastikan komponen berhasil dipanggil.]
+    > [Saya mengecek kembali kode dan menyadari bahwa data array hanya disimpan, tetapi tidak ditampilkan secara dinamis. Saya juga melihat contoh dokumentasi React tentang penggunaan .map(). ]
     > 
 - **Kolaborasi dengan AI:** *Bagaimana kamu mengarahkan AI untuk membantu mencari solusi?*
     
-    > [Bantu saya mencari penyebab halaman React menjadi blank putih setelah menggunakan React Router. Tolong cek kemungkinan kesalahan pada BrowserRouter, Routes, dan Route.]
+    > [Saya meminta AI untuk membantu memperbaiki cara menampilkan array di React menggunakan component terpisah (Card).]
     > 
 - **Solusi Akhir:** *Jelaskan secara singkat logika pemecahan masalahnya (jangan sekadar copy-paste kode).*
     
-    > [Ternyata ada kesalahan pada penulisan import dan struktur Route di React Router. Setelah memperbaiki penempatan BrowserRouter dan memastikan path serta elemen komponennya benar, halaman akhirnya dapat tampil normal kembali.]
+    > [ Saya menggunakan .map() untuk mengiterasi data santri, lalu mengirimkan props (nama, kelas, hafalan) ke component Card. Dengan begitu setiap data tampil dalam bentuk card yang terpisah.]
     > 
 
 ---
@@ -78,9 +78,5 @@
 
 *Setelah 1 pekan mengerjakan proyek ini dengan metode Vibecoding, pelajaran berharga apa yang kamu dapatkan tentang peran manusia sebagai 'Arsitek' dibandingkan AI sebagai 'Asisten Pengetik'?*
 
-> [Selama satu minggu mengerjakan proyek ini dengan metode vibecoding, saya jadi paham bahwa manusia tetap berperan sebagai pengarah utama atau “arsitek” yang menentukan ide, tujuan, dan apa yang ingin dibuat. AI hanya membantu sebagai alat untuk mempercepat proses, seperti menulis atau membuat kode sesuai instruksi.
-
-Saya juga belajar bahwa walaupun AI bisa sangat membantu, tetap perlu manusia yang memberi arahan yang jelas supaya hasilnya sesuai dengan yang diinginkan. Tanpa arahan dari manusia, hasil dari AI bisa saja melenceng atau kurang tepat.
-
-Jadi, kesimpulannya manusia tetap yang mengatur dan berpikir, sedangkan AI hanya membantu dalam proses pengerjaan supaya lebih cepat dan mudah.]
->
+> [Setelah mengerjakan project ini, saya belajar bahwa React sangat bergantung pada konsep component dan reusable code. Dengan memecah tampilan menjadi component seperti Card, kode menjadi lebih rapi dan mudah dikembangkan.]
+> [ Saya juga memahami bahwa manusia tetap berperan sebagai pengatur struktur aplikasi, sedangkan AI membantu mempercepat pembuatan kode. ]
