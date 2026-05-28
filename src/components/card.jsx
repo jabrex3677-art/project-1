@@ -9,7 +9,6 @@
 //   )
 // }
 
-export default Card
 
 function Card(props) {
   return (
